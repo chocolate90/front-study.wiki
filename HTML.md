@@ -37,3 +37,4 @@ Inline은 공간이 있으면 그 옆에 배치가 가능하다.
 ```
 
 ### HTML의 기본 구조
+![html](https://user-images.githubusercontent.com/74293804/103764552-03c09500-505f-11eb-9424-040d9488cefa.png)
