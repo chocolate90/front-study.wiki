@@ -43,6 +43,10 @@ console.log(maxNumber); // 5
 maxNumber = 4;
 console.log(maxNumber); // error
 
+Note!
+Immutable data types: primitive types, frozen object (i.e. object. freeze())
+Mutable data types: all objects by default are mutable in JS
+
 Favor immutable data type always for a few reasons:
 - security
 - thread safety
